@@ -1,7 +1,7 @@
 {
   "doc": "zat.snapshot.v1",
   "schema_version": 1,
-  "generated_at": "2026-11-30T00:00:00.091Z",
+  "generated_at": "2026-11-30T00:05:00.039Z",
   "ttl_seconds": 600,
   "reality_servers": [
     {
@@ -49,8 +49,8 @@
     "avoid_rotation_during_call": true
   },
   "committee_rank_beacon": {
-    "period": 20786,
-    "signature": "rNmsj4MWhbg1m/RzM9+UGrniD781/CzNr8Wi+Efic8qH2xFRd/AHShH/djO+sMd0NUntH/Hysnqg7Bai8odpBg=="
+    "period": 20787,
+    "signature": "AEEn+M3i4m95xM5TsQKipsEdCutc/2gQIzK8ebU/Y0oMXAMK+n71cSF6QdRNx2UoEGTUhU33oVvj375M4wOHAg=="
   },
-  "signature": "Mvn3e3MOPh8WwG2/WIsvAKoDg3A9q9RBNAvTnrTS7MCElP4oeMsqWQNEMT5PHSxMqN7N8X67RoM9s2OnSbd8DQ=="
+  "signature": "sZ7ROa0OMI7+//kpZ8jfN8eD6pql9hf97lzci3oV5WKIX6HaLNhmEq8NzRNq4O9IOKwjJdlitvpMqnzOlWB5DQ=="
 }
