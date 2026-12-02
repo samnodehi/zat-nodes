@@ -1,7 +1,7 @@
 {
   "doc": "zat.snapshot.v1",
   "schema_version": 1,
-  "generated_at": "2026-12-02T09:20:00.041Z",
+  "generated_at": "2026-12-02T09:25:00.017Z",
   "ttl_seconds": 600,
   "reality_servers": [
     {
@@ -52,5 +52,5 @@
     "period": 20789,
     "signature": "Z6SPpcJoYOBeq9PYy3LSUdrhUZ3JeUxUtqRWKnh0GxAMhbh8T24J2xpeCydjelpPXOtuIxcXF5AN3SWh8Bi4Aw=="
   },
-  "signature": "57epOdUzz9WBI63/yZaCbR65KiotBsPNBO0sXeuMCJaAoPI7OLha45s65/tIQbFczjnhwBAkvqPcn8IdnGGPCQ=="
+  "signature": "XsKDtiEDdzoTDSu5jlwlQRUezDW3KnLKRtdrYAJN3SVe+ClulTtF7pwcxi7A/KKRfq9y9fBEKoLLXgFInYIEDw=="
 }
